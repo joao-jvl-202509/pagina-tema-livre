@@ -153,3 +153,45 @@ h1 {
     font-size: 80px;
     border-bottom: 2px solid white;
 }
+
+.personagem{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-between;
+    width: 90%;
+    margin: 30px auto;
+    margin-bottom: 60px;
+}
+
+.personagem-info h2{
+    font-size: 50px;
+    font-family: "Bebas Neue", sans-serif;
+    border-bottom: 2px solid #FF4FA3;
+}
+
+.personagem-info p{
+    font-size: 30px;
+    width: 800px;
+    text-align: justify;
+    margin: 15px;
+}
+
+.personagem figure img{
+    width: 500px;
+    height: auto;
+    border-radius: 10%;
+}
+
+.personagem figure{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.personagem figcaption{
+    display: flex;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+}
