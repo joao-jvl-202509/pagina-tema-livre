@@ -12,6 +12,9 @@ body{
 h1 {
     font-family: 'Bebas Neue', sans-serif;
     color: #FF4FA3;
+    margin: 35px;
+    font-size: 80px;
+    border-bottom: 2px solid white;
 }
 
 .topo{
@@ -116,7 +119,6 @@ h1 {
 
 .texto-container{
     margin:35px;
-    width: 1500px;
     height: auto;
 }
 
@@ -125,33 +127,23 @@ h1 {
     font-size: 30px;
 }
 
-.historia-imagem{
+.imagem{
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.historia-imagem figcaption{
+.imagem figcaption{
     text-align: center;
-    margin-top: 10px;
+    margin: 15px;
+    font-size: 20px;
 }
 
-.historia-imagem img{
-    margin: 0px;
+.imagem img{
+    margin-top: 20px;
     width: 800px;
     height: auto;
     border-radius: 20px;
-    transition: transform 0.3s ease;
-}
-
-.historia-imagem:hover img{
-    transform: scale(1.1);
-}
-
-.titulo-personagens h1{
-    margin: 35px;
-    font-size: 80px;
-    border-bottom: 2px solid white;
 }
 
 .personagem{
