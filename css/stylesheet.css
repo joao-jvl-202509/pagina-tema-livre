@@ -187,3 +187,46 @@ h1 {
     font-size: 18px;
     margin-top: 20px;
 }
+
+.quiz {
+    width: 80%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #241d3d;
+    border-radius: 15px;
+}
+
+.quiz form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quiz h2 {
+    color: #ff4fa3;
+    text-align: center;
+}
+
+.quiz input:not([type="radio"]) {
+    padding: 12px;
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+    background-color: #171329;
+    color: white;
+}
+
+.quiz label {
+    color: #ffffff;
+}
+
+.quiz button {
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff4fa3;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
