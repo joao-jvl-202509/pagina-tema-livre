@@ -49,14 +49,14 @@ Também é possível utilizar a extensão Live Server do Visual Studio Code para
 
 As imagens utilizadas no projeto foram obtidas em:
 
-`logo-gta-vi` - https://ru.pinterest.com/pin/361836151335624717/
-`gta-vi-02` - https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/GTA-6.jpg?w=1200&h=900&crop=1
-`gta-vi-03` - https://www.memoriabit.com.br/grand-theft-auto-vi/
-`gta-vi-04` - https://br.pinterest.com/mobb1714/jason-duval/
-`gta-vi-05` - https://www.instagram.com/p/DJUk0dPJGQS/?img_index=5
-`gta-vi-06` - https://gta6bible.com/characters/cal-hampton/
-`gta-vi-07` - https://gta.fandom.com/wiki/Aldo_M%C3%A9ndez
-`gta-vi-08` - https://insider-gaming.com/br/rockstar-divulga-mapa-oficial-de-gta-6-com-todas-as-regioes-de-leonida/
+- `logo-gta-vi` - https://ru.pinterest.com/pin/361836151335624717/
+- `gta-vi-02` - https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/GTA-6.jpg?w=1200&h=900&crop=1
+- `gta-vi-03` - https://www.memoriabit.com.br/grand-theft-auto-vi/
+- `gta-vi-04` - https://br.pinterest.com/mobb1714/jason-duval/
+- `gta-vi-05` - https://www.instagram.com/p/DJUk0dPJGQS/?img_index=5
+- `gta-vi-06` - https://gta6bible.com/characters/cal-hampton/
+- `gta-vi-07` - https://gta.fandom.com/wiki/Aldo_M%C3%A9ndez
+- `gta-vi-08` - https://insider-gaming.com/br/rockstar-divulga-mapa-oficial-de-gta-6-com-todas-as-regioes-de-leonida/
 
 **OBS.:** Algumas imagens tiveram o seu fundo retirado usando o site: https://www.remove.bg/pt-br
 
