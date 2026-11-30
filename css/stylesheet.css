@@ -188,13 +188,29 @@ h1 {
     margin-top: 20px;
 }
 
+
 .quiz {
     width: 80%;
-    max-width: 600px;
-    margin: 50px auto;
-    padding: 30px;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 35px;
     background-color: #241d3d;
+    border: 1px solid #8b5cf6;
     border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.quiz h2 {
+    color: #ff4fa3;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.quiz p {
+    color: #C7C1D6;
+    text-align: center;
+    margin-bottom: 30px;
 }
 
 .quiz form {
@@ -203,30 +219,52 @@ h1 {
     gap: 12px;
 }
 
-.quiz h2 {
-    color: #ff4fa3;
-    text-align: center;
-}
-
-.quiz input:not([type="radio"]) {
-    padding: 12px;
-    border: 1px solid #8b5cf6;
-    border-radius: 8px;
-    background-color: #171329;
-    color: white;
-}
-
 .quiz label {
     color: #ffffff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.quiz input,
+.quiz select {
+    width: 100%;
+    padding: 13px;
+    background-color: #171329;
+    color: #ffffff;
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.quiz input:focus,
+.quiz select:focus {
+    border-color: #ff4fa3;
+    box-shadow: 0 0 6px #ff4fa3;
+}
+
+.quiz h3 {
+    color: #00d9e8;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 5px;
 }
 
 .quiz button {
-    padding: 12px;
-    margin-top: 15px;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #ff4fa3;
+    color: #ffffff;
     border: none;
     border-radius: 8px;
-    background-color: #ff4fa3;
-    color: white;
+    font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz button:hover {
+    background-color: #e83289;
+    box-shadow: 0 0 12px #ff4fa3;
 }

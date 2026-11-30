@@ -6,7 +6,6 @@
     <meta name="description" content="Conheça mais sobre o mundo do GTA VI">
     <title>Sobre o GTA VI</title>
     <link rel="stylesheet" href="css/stylesheet.css">
-    <script src="javascript/script.js"></script>
 </head>
 <body>
     <header class="topo">
@@ -116,29 +115,82 @@
                     arquitetura, praias e iluminação neon.</p>
             </div>
         </section>
+        
         <section class="quiz">
-            <h1>QuiZ sobre GTA</h1>
-            <p>Responda às perguntas e descubra se você é um verdadeiro fã da franquia.</p>
+            <h2>Teste seus conhecimentos sobre GTA!</h2>
+            <p>Responda às seis perguntas e descubra se você conhece mesmo a franquia!</p>
             <form>
-                <h3>Pergunta 1</h3>
-                <p>Qual é o nome do protagonista de GTA Vice City?</p>
-                <label>
-                    <input type="radio" name="pergunta1" value="Tommy Vercetti" required>
-                    Tommy Vercetti
-                </label>
-
-                <label>
-                    <input type="radio" name="pergunta1" value="Carl Johnson">
-                    Carl Johnson
-                </label>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
             
-                <label>
-                    <input type="radio" name="pergunta1" value="Claude">
-                    Claude
-                </label>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+            
+                <h3>Pergunta 1</h3>
+                <label for="p1">Qual é o protagonista de GTA Chinatown Wars?</label>
+                <select id="p1" name="p1" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Huang Lee">Huang Lee</option>
+                    <option value="Victor Vance">Victor Vance</option>
+                    <option value="Johnny Klebitz">Johnny Klebitz</option>
+                    <option value="Luis Lopez">Luis Lopez</option>
+                </select>
+            
+                <h3>Pergunta 2</h3>
+                <label for="p2">Qual é o nome da gangue de CJ em GTA San Andreas?</label>
+                <select id="p2" name="p2" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Ballas">Ballas</option>
+                    <option value="Grove Street Families">Grove Street Families</option>
+                    <option value="Vagos">Los Santos Vagos</option>
+                    <option value="The Lost MC">The Lost MC</option>
+                </select>
+            
+                <h3>Pergunta 3</h3>
+                <label for="p3">Quem é o protagonista da expansão The Lost and Damned?</label>
+                <select id="p3" name="p3" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Niko Bellic">Niko Bellic</option>
+                    <option value="Johnny Klebitz">Johnny Klebitz</option>
+                    <option value="Luis Lopez">Luis Lopez</option>
+                    <option value="Tommy Vercetti">Tommy Vercetti</option>
+                </select>
+            
+                <h3>Pergunta 4</h3>
+                <label for="p4">Qual é o protagonista de GTA Vice City Stories?</label>
+                <select id="p4" name="p4" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Lance Vance">Lance Vance</option>
+                    <option value="Tommy Vercetti">Tommy Vercetti</option>
+                    <option value="Victor Vance">Victor Vance</option>
+                    <option value="Carl Johnson">Carl Johnson</option>
+                </select>
+            
+                <h3>Pergunta 5</h3>
+                <label for="p5">Em qual cidade se passa GTA III?</label>
+                <select id="p5" name="p5" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Vice City">Vice City</option>
+                    <option value="San Fierro">San Fierro</option>
+                    <option value="Liberty City">Liberty City</option>
+                    <option value="Los Santos">Los Santos</option>
+                </select>
+            
+                <h3>Pergunta 6</h3>
+                <label for="p6">Qual é o nome do condado fictício localizado ao norte de Los Santos em GTA V?</label>
+                <select id="p6" name="p6" required>
+                    <option value="" disabled selected>Selecione uma resposta</option>
+                    <option value="Red County">Red County</option>
+                    <option value="Blaine County">Blaine County</option>
+                    <option value="Bone County">Bone County</option>
+                    <option value="Flint County">Flint County</option>
+                </select>
+            
                 <button type="submit">Enviar respostas</button>
+            
             </form>
         </section>
     </main>
+    <script src="javascript/script.js"></script>
 </body>
 </html>
