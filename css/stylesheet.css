@@ -278,6 +278,21 @@ h1 {
     box-shadow: 0 0 12px #ff4fa3;
 }
 
+/*essa parte mexe no rodapé do site*/
+footer {
+    background-color: #241d3d;
+    color: #C7C1D6;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #FF4FA3;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
 
 /*aqui adiciona a responsividade para tablets e celulares*/
 @media (max-width:768px){
